@@ -121,7 +121,7 @@ class LungCancerApp:
         self._build_ui()
 
         self.log("System initialized.")
-        self.log(f"Dataset folder: {DATA_DIR}")
+        self.log(f"Dataset folder: {os.path.relpath(DATA_DIR, BASE_DIR)}")
         self._try_load_saved_model()
 
     # ---------------------- UI ----------------------

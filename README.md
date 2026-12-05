@@ -4,6 +4,8 @@ A desktop app that classifies lung CT scan images as **Normal**, **Benign**, or 
 
 I built it as a Soft Computing course project.
 
+![App screenshot](docs/app_screenshot.png)
+
 > ⚠️ **Disclaimer:** This is an educational project. It is **not** a medical device and must not be used for real diagnosis.
 
 ## Features
